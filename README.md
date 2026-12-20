@@ -1,7 +1,7 @@
 # ryza-ai
 
 > [!IMPORTANT]
-> Project archived as it's development now continued on another [repo](manot40/ryza-rs). Written in Rust natively for better spine render performance.
+> Project archived as it's development now continued on another [repo](https://github.com/manot40/ryza-rs). Written in Rust natively for better spine render performance.
 
 An offline-capable AI companion game featuring **Ryza** (Reisalin Stout) from the _Atelier Ryza_ series. Chat with her, explore the world map, complete quests, and hear her speak — all powered by a user-supplied OpenAI-compatible LLM and TTS endpoint, with no dependency on any official server.
 
